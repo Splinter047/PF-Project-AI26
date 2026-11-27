@@ -4,4 +4,5 @@ project(PF_Project_AI26)
 set(CMAKE_CXX_STANDARD 14)
 
 add_executable(PF_Project_AI26
-        main.cpp)
+        main.cpp
+        meow.cpp)
